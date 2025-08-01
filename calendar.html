@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calendar UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+  />
+  <style>
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-gray-700 to-cyan-400 min-h-screen flex items-start justify-center p-4">
+  <div class="w-full max-w-xs mt-10 relative font-sans">
+    <a href="home.html">
+      <button aria-label="Back" class="text-black text-2xl mb-4">
+        <i class="fas fa-arrow-left"></i>
+      </button>
+    </a>
+    <form class="text-black">
+      <label for="task" class="block mb-1 text-sm font-normal">What is to be done?</label>
+      <div class="flex items-center border-b border-black mb-6">
+        <input
+          id="task"
+          type="text"
+          value="Jogging"
+          class="bg-transparent outline-none w-full text-sm font-semibold"
+        />
+        <button type="button" aria-label="Voice input" class="text-black text-lg ml-2">
+          <i class="fas fa-microphone"></i>
+        </button>
+      </div>
+
+      <label for="due-date" class="block mb-1 text-sm font-normal">Due date</label>
+      <div class="relative w-64">
+        <input
+          id="due-date"
+          type="text"
+          readonly
+          value="July 2025"
+          class="w-full border-b border-black text-sm font-semibold pr-8 cursor-default bg-transparent"
+        />
+        <button
+          type="button"
+          aria-label="Clear date"
+          class="absolute right-6 top-1/2 -translate-y-1/2 text-black text-lg"
+        >
+          <i class="fas fa-times"></i>
+        </button>
+        <button
+          type="button"
+          aria-label="Open calendar"
+          class="absolute right-0 top-1/2 -translate-y-1/2 text-black text-lg"
+        >
+          <i class="fas fa-calendar-alt"></i>
+        </button>
+      </div>
+    </form>
+    <div class="absolute top-20 left-1/2 -translate-x-1/2">
+      <img
+        src="image/Group 23.png"
+        alt="Calendar Preview"
+        class="w-350 rounded-5xl shadow-lg"
+      />
+    </div>
+  </div>
+</body>
+</html>

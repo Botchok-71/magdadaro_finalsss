@@ -1,0 +1,93 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica', sans-serif;
+  background: linear-gradient(to bottom, #3a5a5a, #2aa1b1);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+
+.container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.check-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 16px;
+  color: black;
+}
+
+.header-right {
+  display: flex;
+  gap: 24px;
+  font-size: 24px;
+  color: black;
+}
+
+.main-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.button {
+  background-color: white;
+  border-radius: 16px;
+  padding: 12px 24px;
+  font-weight: 600;
+  color: black;
+  border: 2px solid #3ae89f;
+  text-align: center;
+  cursor: pointer;
+}
+
+
+.add-button {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: black;
+  color: white;
+  font-size: 30px;
+  width: 52.1px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}

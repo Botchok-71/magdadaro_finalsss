@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Task Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+  />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <div class="min-h-screen w-full flex flex-col px-5 pt-5 pb-10"
+       style="background: linear-gradient(180deg, #3B4B4B 0%, #2AB1B9 100%)">
+    <button aria-label="Back" class="w-6 h-6 text-black mb-6">
+      <i class="fas fa-arrow-left"></i>
+    </button>
+
+    <form class="flex flex-col space-y-6 text-black text-sm font-normal">
+      <label class="flex items-center justify-between">
+        <span>What is to be done?</span>
+        <i class="fas fa-microphone text-black text-lg"></i>
+      </label>
+      <input
+        type="text"
+        aria-label="What is to be done?"
+        class="border-b border-black bg-transparent outline-none w-full"
+      />
+
+      <label class="flex items-center justify-between">
+        <span>Due date</span>
+        <i class="fas fa-calendar-alt text-black text-lg"></i>
+      </label>
+      <input
+        type="date"
+        aria-label="Due date"
+        class="border-b border-black bg-transparent outline-none w-full"
+      />
+
+      <label class="flex items-center justify-between text-[8px] font-light">
+        <span>Time not set</span>
+        <i class=""></i>
+      </label>
+      <input
+        type="time"
+        aria-label="Time not set"
+        class="border-b border-black bg-transparent outline-none w-full"
+      />
+
+      <label class="text-xs font-normal">
+        Add to Lists
+        <select
+          aria-label="Add to Lists"
+          class="block w-full bg-transparent border-b border-black outline-none mt-1 text-black text-sm"
+        >
+          <option>Workout</option>
+        </select>
+      </label>
+      <a href="calendar.html">
+        <img src="image/Rectangle 15.png" alt="Save Button" class="mt-10" width="145" height="14">
+      </a>
+    </form>
+  </div>
+</body>
+</html>

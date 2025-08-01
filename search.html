@@ -1,0 +1,51 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Activity List</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+  />
+</head>
+<body class="min-h-screen bg-gradient-to-b from-gray-800 to-cyan-600">
+  <header class="bg-cyan-500 flex items-center px-4 h-12">
+    <a href="home.html" aria-label="Back" class="text-black text-xl">
+      <i class="fas fa-arrow-left"></i>
+    </a>
+    <div class="flex-1 text-center text-black text-sm font-normal">
+      Search
+    </div>
+    <div class="w-6"></div>
+  </header>
+
+  <main class="p-4 space-y-4">
+    <div
+      class="flex items-center bg-white rounded-full px-4 py-2 max-w-full w-full"
+      role="listitem"
+    >
+      <div class="text-black text-xl w-8 flex justify-center">
+        <i class="fas fa-running" aria-hidden="true"></i>
+      </div>
+      <div class="ml-3">
+        <div class="text-black text-sm font-normal leading-none">Jogging</div>
+        <div class="text-black text-xs font-light leading-none">Workout</div>
+      </div>
+    </div>
+
+    <div
+      class="flex items-center bg-white rounded-full px-4 py-2 max-w-full w-full"
+      role="listitem"
+    >
+      <div class="text-black text-xl w-8 flex justify-center">
+        <i class="fas fa-utensils" aria-hidden="true"></i>
+      </div>
+      <div class="ml-3">
+        <div class="text-black text-sm font-normal leading-none">Breakfast</div>
+        <div class="text-black text-xs font-light leading-none">Personal</div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

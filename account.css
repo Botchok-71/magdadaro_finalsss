@@ -1,0 +1,118 @@
+/* General styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #4B6B6B 0%, #3DB6B6 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 2rem;
+}
+
+.min-h-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.max-w-md {
+  max-width: 28rem; /* Keeps the original size as 400px */
+}
+
+.space-y-4 {
+  gap: 1rem;
+}
+
+.self-start {
+  align-self: flex-start;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+.text-black {
+  color: black;
+}
+
+.input-label {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  transform: translateY(-50%);
+  color: #b0b0b0;
+}
+
+.input-field {
+  width: 100%;
+  padding: 1rem 2rem 1rem 3rem;
+  border-radius: 0.75rem;
+  border: 2px solid #e0e0e0;
+  color: #333;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: border-color 0.3s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #1B4B4B;
+}
+
+.terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.terms-checkbox {
+  width: 1rem;
+  height: 1rem;
+}
+
+.terms-label {
+  font-size: 0.875rem;
+  color: black;
+}
+
+.terms-label .underline {
+  text-decoration: underline;
+}
+
+.submit-link {
+  text-decoration: none;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 1rem;
+  background-color: #1B4B4B;
+  color: white;
+  font-weight: bold;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #2a6a6a;
+}

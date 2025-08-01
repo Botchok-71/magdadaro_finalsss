@@ -1,0 +1,86 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(180deg, #3a4a4c 0%, #1fa1a9 100%);
+}
+
+/* Container style */
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  min-height: 100vh;
+}
+
+/* Back button style */
+.back-button {
+  background: none;
+  border: none;
+  color: black;
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2rem;
+  height: 2rem;
+  margin-bottom: 2rem;
+  cursor: pointer;
+}
+
+/* Title style */
+.title {
+  font-weight: bold;
+  font-size: 2.5rem;
+  text-align: center;
+  color: black;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+/* Input field style */
+.input-field {
+  width: 100%;
+  max-width: 100rem;
+  padding: 1rem 2.5rem;
+  margin-top: 2rem;
+  border-radius: 2.5rem;
+  box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.5);
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.input-field:focus {
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+  border-color: #00bcd4;
+}
+
+/* Done button container */
+.button-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: auto;
+}
+
+/* Done button style */
+.done-button {
+  background-color: #1f4e4f;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: bold;
+  padding: 0.5rem 1.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+.done-button:hover {
+  background-color: #1a4040;
+}
